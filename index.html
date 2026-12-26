@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Allen Justine K. Araniel | IT Student & Aspiring Programmer</title>
+<meta name="description" content="Portfolio of Allen Justine K. Araniel, IT student and aspiring programmer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo">Allen<span>.dev</span></a>
+  <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  <nav id="menu">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- HOME -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="greet">BSIT student at Southern Leyte State University</p>
+    <h1>I'm <span class="red" data-bind="name">Allen Justine K. Araniel</span></h1>
+    <h2>A <span id="typed" class="red"></span><span class="caret"></span></h2>
+    <p class="lead">I build responsive websites with HTML, CSS and JavaScript, and I design logos, posters and product mockups. I'm finishing my BSIT and looking for an internship where I can ship real work.</p>
+    <div class="btns">
+      <a href="#contact" class="btn primary"><i class="fa-regular fa-comment-dots"></i> Contact Me</a>
+    </div>
+    <div class="socials" data-socials></div>
+  </div>
+  <div class="hero-img">
+    <div class="ring"><img src="assets/profile.png" alt="Portrait of Allen Justine K. Araniel" data-bind-src="photo"></div>
+    <div class="chip c1"><i class="fa-solid fa-certificate"></i> freeCodeCamp certified</div>
+    <div class="chip c2"><i class="fa-solid fa-graduation-cap"></i> BSIT · SLSU</div>
+    <div class="chip c3"><i class="fa-solid fa-circle"></i> Open to internships</div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2 class="title">About <span class="red">Me</span></h2>
+  <div class="about-grid">
+    <div class="skills reveal" id="skills"><h3>Skills</h3></div>
+    <div class="about-text reveal">
+      <p>I'm an Information Technology student who likes finishing things. I earned freeCodeCamp certificates in JavaScript and Responsive Web Design, and I apply the same care to design work like brand identities and posters.</p>
+      <div class="facts">
+        <div><h4>Education</h4><p data-bind="education">Bachelor of Science in Information Technology<br>Your University, 2022 – present</p></div>
+        <div><h4>Interests &amp; Hobbies</h4><p data-bind="hobbies">Web development, gaming, learning new frameworks, tinkering with electronics.</p></div>
+        <div><h4>Career Goals</h4><p data-bind="goals">To become a full-stack developer who builds reliable, useful software and keeps growing with a great team.</p></div>
+        <div><h4>Personal Info</h4><p data-bind="personal">Nationality: Filipino · Languages: English, Filipino, Cebuano</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="cards3">
+    <article class="info reveal"><i class="fa-solid fa-location-dot"></i><h3>My Location</h3><p>Where I'm based and available for on-site or remote work.</p><strong data-bind="location"></strong></article>
+    <article class="info reveal"><i class="fa-solid fa-envelope"></i><h3>Email Address</h3><p>The best way to reach me about projects and opportunities.</p><strong data-bind="email"></strong></article>
+    <article class="info reveal"><i class="fa-solid fa-phone"></i><h3>Phone Number</h3><p>Call or text me during the day, Philippine time.</p><strong data-bind="phone"></strong></article>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section alt">
+  <h2 class="title">Latest <span class="red">Projects</span></h2>
+  <div class="grid" id="projectGrid"></div>
+
+  <h3 class="subtitle">Certificates</h3>
+  <p class="muted center">Select a certificate to view it larger.</p>
+  <div class="grid certs" id="certGrid"></div>
+  <div class="center"><button class="btn ghost" id="certMore" type="button" aria-expanded="false"></button></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2 class="title">Contact <span class="red">Me</span></h2>
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <h3>Let's talk</h3>
+      <p class="muted">Have a project, an internship opportunity, or a question? Send a message and I'll reply as soon as I can.</p>
+      <ul>
+        <li><i class="fa-solid fa-envelope"></i><span data-bind="email"></span></li>
+        <li><i class="fa-solid fa-phone"></i><span data-bind="phone"></span></li>
+        <li><i class="fa-solid fa-location-dot"></i><span data-bind="location"></span></li>
+      </ul>
+      <div class="btns"><a class="btn primary" id="mailBtn" href="#"><i class="fa-solid fa-paper-plane"></i> Send email</a><button class="btn ghost" id="copyBtn" type="button"><i class="fa-regular fa-copy"></i> Copy address</button></div>
+      <div class="socials" data-socials></div>
+    </div>
+    <form class="card form reveal" id="contactForm" novalidate>
+      <label>Full Name<input name="name" type="text" required autocomplete="name"></label>
+      <label>Email Address<input name="email" type="email" required autocomplete="email"></label>
+      <label>Subject<input name="subject" type="text" required></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn primary" type="submit">Send Message</button>
+      <p class="status" id="formStatus" role="status"></p>
+    </form>
+  </div>
+
+</section>
+</main>
+
+<footer><p>&copy; <span id="year"></span> <span data-bind="name"></span>. All rights reserved.</p></footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="close" id="lbClose" aria-label="Close preview"><i class="fa-solid fa-xmark"></i></button>
+  <button class="nav-arrow prev" id="lbPrev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+  <img id="lbImg" alt="">
+  <button class="nav-arrow next" id="lbNext" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+  <p id="lbCap"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
